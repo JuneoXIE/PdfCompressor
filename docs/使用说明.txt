@@ -1,0 +1,13 @@
+# PDF 压缩器 1.0
+
+Windows 10/11 x64，需系统 .NET Framework 4.8。双击本目录中的 PdfCompressor.exe，选择 PDF、调整五档压缩强度后点击“开始压缩”。默认均衡档为 150 DPI。
+
+全程离线。结果保存在原目录，追加“_压缩”，重名自动编号，原文件不会覆盖。没有压缩收益时不另存。强力档会降低图片清晰度，实际缩小比例取决于文件内容。加密文件需先解密，数字签名不会在重写后保持有效。
+
+请保留 exe 旁边的配置文件和 engine 文件夹。VC 运行库已随引擎提供，不必另行安装。
+
+source 内保留本程序最小源码和构建脚本。licenses、LICENSE.txt、THIRD-PARTY.txt 是许可文件。上一级目录的 ghostscript-10.08.0.tar.xz 是引擎完整对应源码，运行时无需解压；再次分发时须同时提供源码获取渠道。
+
+若需重建，关闭程序后在 source 目录执行 powershell -NoProfile -File .\build.ps1。使用系统 Framework C# 编译器，无需 NuGet 或 Python。
+
+后台集成验收已通过。桌面自动化被用户 Esc 停止，最终完整点击流程尚未验收。

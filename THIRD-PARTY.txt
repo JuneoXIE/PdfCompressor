@@ -1,0 +1,23 @@
+Ghostscript 10.08.0, Copyright Artifex Software, Inc. and contributors.
+License: GNU AGPL v3. Original binaries are unmodified.
+Official release: https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/tag/gs10080
+Binary origin: https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10080/gs10080w64.exe
+Binary installer SHA-256: 52a91b8bf09298788d7a57b9206127026c23eacd75405f0a131e26dc381dce50
+Corresponding source (also supplied beside the application ZIP):
+https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10080/ghostscript-10.08.0.tar.xz
+Source SHA-256: c20492bc8ebb96c87fa2e52a0926e1cda8cde95d66145e018ac713fed5da38cf
+Build instructions and third-party component sources are in the source archive.
+See LICENSE.txt and licenses/Ghostscript for the complete license texts and notices.
+This software is based in part on the work of the Independent JPEG Group.
+This software uses the FreeType Project, LittleCMS, libpng, OpenJPEG, zlib,
+Brotli and other components documented in licenses/Ghostscript/doc/src/thirdparty.rst.
+
+Microsoft Visual C++ Runtime 14.29.30153 x64:
+msvcp140.dll, vcruntime140.dll, vcruntime140_1.dll.
+Unmodified runtime files extracted from vcredist_x64.exe supplied in the
+official Ghostscript installer. Copyright Microsoft Corporation.
+Separate Microsoft terms apply; these files are not covered by AGPL.
+See licenses/Microsoft-VC-Runtime.rtf.
+
+The PDF Compressor C# application and its supplied build and test scripts:
+AGPL-3.0-or-later, source included in source/; no warranty.
